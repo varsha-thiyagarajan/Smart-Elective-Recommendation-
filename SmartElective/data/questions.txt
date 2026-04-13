@@ -1,0 +1,190 @@
+# Smart Elective Recommendation System — Question Bank
+# Format:
+#   CATEGORY:<LOGICAL|TECHNICAL|CREATIVE>
+#   TEXT:<question text>
+#   OPT:<option>
+#   OPT:<option>
+#   OPT:<option>
+#   OPT:<option>
+#   ANS:<1-indexed correct answer>
+# Blocks are separated by blank lines.
+
+# ─────────────────────────────────────────
+# LOGICAL REASONING
+# ─────────────────────────────────────────
+
+CATEGORY:LOGICAL
+TEXT:A train travels 60 km in 45 minutes. What is its speed in km/h?
+OPT:75 km/h
+OPT:80 km/h
+OPT:90 km/h
+OPT:100 km/h
+ANS:2
+
+CATEGORY:LOGICAL
+TEXT:If all Bloops are Razzles and all Razzles are Lazzles, which statement must be true?
+OPT:All Lazzles are Bloops
+OPT:All Bloops are Lazzles
+OPT:Some Razzles are not Lazzles
+OPT:No Lazzles are Razzles
+ANS:2
+
+CATEGORY:LOGICAL
+TEXT:Find the next number in the series: 2, 6, 12, 20, 30, __
+OPT:40
+OPT:42
+OPT:44
+OPT:48
+ANS:2
+
+CATEGORY:LOGICAL
+TEXT:A clock shows 3:15. What is the angle between the hour and minute hands?
+OPT:0 degrees
+OPT:7.5 degrees
+OPT:15 degrees
+OPT:22.5 degrees
+ANS:2
+
+CATEGORY:LOGICAL
+TEXT:In a row of students, Ravi is 7th from the left and 11th from the right. How many students are in the row?
+OPT:16
+OPT:17
+OPT:18
+OPT:19
+ANS:2
+
+CATEGORY:LOGICAL
+TEXT:If SCHOOL is coded as RBNNNK, what is the code for TEACHER?
+OPT:SDZBNDS
+OPT:SDZBDQD
+OPT:SZBCDQD
+OPT:SDZBDQF
+ANS:2
+
+CATEGORY:LOGICAL
+TEXT:Which number does not belong: 2, 3, 5, 7, 9, 11, 13?
+OPT:3
+OPT:7
+OPT:9
+OPT:11
+ANS:3
+
+# ─────────────────────────────────────────
+# TECHNICAL PROFICIENCY
+# ─────────────────────────────────────────
+
+CATEGORY:TECHNICAL
+TEXT:What is the time complexity of binary search on a sorted array?
+OPT:O(n)
+OPT:O(log n)
+OPT:O(n log n)
+OPT:O(1)
+ANS:2
+
+CATEGORY:TECHNICAL
+TEXT:Which data structure uses LIFO (Last In, First Out) ordering?
+OPT:Queue
+OPT:Linked List
+OPT:Stack
+OPT:Tree
+ANS:3
+
+CATEGORY:TECHNICAL
+TEXT:What does SQL SELECT DISTINCT do?
+OPT:Selects only the first occurrence of each row
+OPT:Selects rows without NULL values
+OPT:Returns unique values only, eliminating duplicates
+OPT:Sorts the result in ascending order
+ANS:3
+
+CATEGORY:TECHNICAL
+TEXT:In networking, what does DNS stand for?
+OPT:Data Network Service
+OPT:Dynamic Name System
+OPT:Domain Name System
+OPT:Digital Network Security
+ANS:3
+
+CATEGORY:TECHNICAL
+TEXT:What is the output of: x = [1,2,3]; print(x[-1]) in Python?
+OPT:1
+OPT:Error
+OPT:None
+OPT:3
+ANS:4
+
+CATEGORY:TECHNICAL
+TEXT:Which of these is NOT a characteristic of Object-Oriented Programming?
+OPT:Encapsulation
+OPT:Polymorphism
+OPT:Compilation
+OPT:Inheritance
+ANS:3
+
+CATEGORY:TECHNICAL
+TEXT:In a relational database, a primary key must be:
+OPT:Nullable and unique
+OPT:Non-null and unique
+OPT:Non-null but may repeat
+OPT:Nullable and may repeat
+ANS:2
+
+CATEGORY:TECHNICAL
+TEXT:What is the purpose of a load balancer in system architecture?
+OPT:Encrypt network traffic
+OPT:Distribute requests across multiple servers
+OPT:Compress static assets
+OPT:Monitor server uptime only
+ANS:2
+
+# ─────────────────────────────────────────
+# CREATIVE THINKING
+# ─────────────────────────────────────────
+
+CATEGORY:CREATIVE
+TEXT:Which of the following best describes lateral thinking?
+OPT:Solving problems using established step-by-step methods
+OPT:Approaching problems from indirect and creative angles
+OPT:Applying mathematical models to real-world problems
+OPT:Using trial and error to eliminate wrong answers
+ANS:2
+
+CATEGORY:CREATIVE
+TEXT:A designer wants to redesign a product used daily by millions. What should be the first step?
+OPT:Start sketching new ideas immediately
+OPT:Research and understand current user pain points
+OPT:Choose a new colour scheme
+OPT:Build a prototype right away
+ANS:2
+
+CATEGORY:CREATIVE
+TEXT:What principle states that the best designs are both functional and aesthetically pleasing?
+OPT:Occam's Razor
+OPT:Form Follows Function
+OPT:Pareto Principle
+OPT:Hick's Law
+ANS:2
+
+CATEGORY:CREATIVE
+TEXT:Which of the following is an example of divergent thinking?
+OPT:Finding the single correct solution to a maths problem
+OPT:Generating many different possible solutions to a problem
+OPT:Following a recipe exactly as written
+OPT:Debugging code using a fixed algorithm
+ANS:2
+
+CATEGORY:CREATIVE
+TEXT:In UX design, an 'empathy map' is used to:
+OPT:Track bug reports from users
+OPT:Understand users' feelings, thoughts, and motivations
+OPT:Map out database schemas
+OPT:Document software versions
+ANS:2
+
+CATEGORY:CREATIVE
+TEXT:Which concept in product design involves continuously iterating based on user feedback?
+OPT:Waterfall Development
+OPT:Big Bang Theory
+OPT:Agile / Design Thinking
+OPT:Compilation pipeline
+ANS:3

@@ -1,0 +1,127 @@
+# Smart Elective Recommendation System — Elective Definitions
+# Format per block:
+#   NAME:<elective name>
+#   DESC:<short description>
+#   WEIGHT:<LOGICAL|TECHNICAL|CREATIVE>:<float>
+#   SKILL:<skill name>:<min level 1-5>
+#   INTEREST:<interest tag>
+# Blocks are separated by blank lines.
+
+NAME:Artificial Intelligence & Machine Learning
+DESC:Core ML algorithms, neural networks, model training and evaluation
+WEIGHT:LOGICAL:0.50
+WEIGHT:TECHNICAL:0.40
+WEIGHT:CREATIVE:0.10
+SKILL:Programming:4
+SKILL:Mathematics:4
+SKILL:Data Analysis:3
+INTEREST:Artificial Intelligence
+INTEREST:Data Science
+INTEREST:Research & Academia
+
+NAME:Cybersecurity & Ethical Hacking
+DESC:Network defence, penetration testing, secure system design
+WEIGHT:LOGICAL:0.45
+WEIGHT:TECHNICAL:0.50
+WEIGHT:CREATIVE:0.05
+SKILL:Programming:3
+SKILL:Problem Solving:4
+SKILL:Networks & Systems:3
+INTEREST:Cybersecurity
+INTEREST:Networks & Systems
+INTEREST:Software Development
+
+NAME:Data Science & Analytics
+DESC:Statistical analysis, data pipelines, visualisation and business intelligence
+WEIGHT:LOGICAL:0.40
+WEIGHT:TECHNICAL:0.35
+WEIGHT:CREATIVE:0.25
+SKILL:Mathematics:4
+SKILL:Data Analysis:4
+SKILL:Programming:3
+INTEREST:Data Science
+INTEREST:Artificial Intelligence
+INTEREST:Research & Academia
+
+NAME:Full-Stack Web Development
+DESC:Frontend/backend development, REST APIs, databases and deployment
+WEIGHT:LOGICAL:0.25
+WEIGHT:TECHNICAL:0.55
+WEIGHT:CREATIVE:0.20
+SKILL:Programming:4
+SKILL:Problem Solving:3
+SKILL:Design / Creativity:2
+INTEREST:Software Development
+INTEREST:UI/UX Design
+INTEREST:Cloud Computing
+
+NAME:UI/UX Design & Human-Computer Interaction
+DESC:User research, prototyping, interaction design and usability testing
+WEIGHT:LOGICAL:0.20
+WEIGHT:TECHNICAL:0.25
+WEIGHT:CREATIVE:0.55
+SKILL:Design / Creativity:4
+SKILL:Communication:3
+SKILL:Research:3
+INTEREST:UI/UX Design
+INTEREST:Research & Academia
+INTEREST:Game Development
+
+NAME:Cloud & Distributed Systems
+DESC:Cloud architecture, microservices, containerisation, scalability
+WEIGHT:LOGICAL:0.35
+WEIGHT:TECHNICAL:0.55
+WEIGHT:CREATIVE:0.10
+SKILL:Programming:3
+SKILL:Problem Solving:4
+SKILL:Teamwork:3
+INTEREST:Cloud Computing
+INTEREST:Networks & Systems
+INTEREST:Software Development
+
+NAME:Embedded Systems & IoT
+DESC:Microcontroller programming, sensor integration, real-time OS
+WEIGHT:LOGICAL:0.40
+WEIGHT:TECHNICAL:0.55
+WEIGHT:CREATIVE:0.05
+SKILL:Programming:3
+SKILL:Mathematics:3
+SKILL:Problem Solving:4
+INTEREST:Embedded Systems
+INTEREST:Networks & Systems
+
+NAME:Game Development & Interactive Media
+DESC:Game engines, physics simulation, graphics programming and game design
+WEIGHT:LOGICAL:0.30
+WEIGHT:TECHNICAL:0.40
+WEIGHT:CREATIVE:0.30
+SKILL:Programming:4
+SKILL:Mathematics:3
+SKILL:Design / Creativity:3
+INTEREST:Game Development
+INTEREST:Software Development
+INTEREST:UI/UX Design
+
+NAME:Research Methods & Technology Innovation
+DESC:Academic writing, systematic review, innovation frameworks, patents
+WEIGHT:LOGICAL:0.45
+WEIGHT:TECHNICAL:0.20
+WEIGHT:CREATIVE:0.35
+SKILL:Research:4
+SKILL:Communication:4
+SKILL:Data Analysis:3
+INTEREST:Research & Academia
+INTEREST:Artificial Intelligence
+INTEREST:Data Science
+
+NAME:Network Engineering & Administration
+DESC:LAN/WAN design, routing protocols, network security and management
+WEIGHT:LOGICAL:0.35
+WEIGHT:TECHNICAL:0.60
+WEIGHT:CREATIVE:0.05
+SKILL:Problem Solving:3
+SKILL:Mathematics:2
+SKILL:Teamwork:3
+INTEREST:Networks & Systems
+INTEREST:Cybersecurity
+INTEREST:Cloud Computing
